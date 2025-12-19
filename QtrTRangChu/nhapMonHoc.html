@@ -1,0 +1,109 @@
+<div id="mesLoi">
+  <i class="fas fa-times-circle" style="color: red"></i>
+  <!-- vòng tròn đỏ với X -->
+  <p id="mes_text">t</p>
+</div>
+<div id="mesthanh">
+  <i class="fas fa-check-circle" style="color: green"></i>
+
+  <!-- vòng tròn đỏ với X -->
+  <p id="mes_thanh">t</p>
+</div>
+<div class="nhapttct">
+  <div class="left_nhapct">
+    <div><h2>Nhập thông tin môn học</h2></div>
+
+    <form action="" class="nhapThongTin">
+      <!-- Mã môn học -->
+      <div>Mã môn học:</div>
+      <div>
+        <input type="text" name="txtMaMonHoc" id="txtMaMonHoc" />
+      </div>
+      <div class="msg Thugon" id="msgMaMonHoc"></div>
+
+      <!-- Tên môn học -->
+      <div>Tên môn học:</div>
+      <div>
+        <input type="text" name="txtTenMonHoc" id="txtTenMonHoc" />
+      </div>
+      <div class="msg Thugon" id="msgTenMonHoc"></div>
+
+      <!-- Số tín chỉ -->
+      <div>Số tín chỉ:</div>
+      <div>
+        <input type="number" name="txtSoTinChi" id="txtSoTinChi" />
+      </div>
+      <div class="msg Thugon" id="msgSoTinChi"></div>
+
+      <!-- Số tiết -->
+      <div>Số tiết:</div>
+      <div>
+        <input type="number" name="txtSoTiet" id="txtSoTiet" />
+      </div>
+      <div class="msg Thugon" id="msgSoTiet"></div>
+
+      <!-- Thứ tự ưu tiên -->
+      <div>Thứ tự ưu tiên:</div>
+      <div>
+        <input type="number" name="txtThuTuUuTien" id="txtThuTuUuTien" />
+      </div>
+      <div class="msg Thugon" id="msgThuTuUuTien"></div>
+
+      <!-- Loại môn -->
+      <div>Loại môn:</div>
+      <div>
+        <select name="txtLoaiMon" id="txtLoaiMon">
+          <option value="">-- Chọn loại môn --</option>
+          <option value="co so">Môn cơ sở</option>
+          <option value="chuyen nganh">Môn chuyên ngành</option>
+        </select>
+      </div>
+      <div class="msg Thugon" id="msgLoaiMon"></div>
+
+      <!-- Ngành -->
+      <div>Ngành:</div>
+      <div>
+        <select name="txtNganh" id="txtNganh">
+          <!-- load từ JS -->
+        </select>
+      </div>
+      <div class="msg Thugon" id="msgNganh"></div>
+
+      <!-- Buttons -->
+      <div class="Thugon">
+        <button type="button" id="btnLuu">Lưu</button>
+        <button type="button" id="btnSua">Sửa</button>
+        <button type="button" id="btnThoat">Thoát</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="right_nhapct">
+    <div>
+      <h2>Chọn Ngành</h2>
+      <i
+        class="fa-solid fa-xmark"
+        id="btnclose"
+        style="color: #dc3545; font-size: 20px"
+      ></i>
+    </div>
+    <div>
+      <input type="text" name="TimKiem" id="TimKiem" />
+      <button type="button" id="btntimkiem">Tìm kiếm</button>
+    </div>
+    <div>
+      <table class="DanhSachNganh">
+        <thead>
+          <tr>
+            <th>Mã ngành</th>
+            <th>tên ngành</th>
+            <th>action</th>
+          </tr>
+        </thead>
+        <tbody id="dsNganh_display">
+          <tr></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

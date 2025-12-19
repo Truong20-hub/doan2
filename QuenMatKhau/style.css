@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  border: 1px solid black;
+  height: 100vh; /* 100% chiều cao màn hình */
+  width: 100vw; /* 100% chiều rộng màn hình */
+}
+#container {
+  width: 100%;
+
+  height: 100%;
+  justify-items: center;
+  align-content: center;
+  background-image: url("./img/image.png");
+}
+#frmQuenMatKhau {
+  border: 1px solid rgba(137, 43, 226, 0.548);
+  width: 30%;
+  padding: 20px;
+  color: white;
+  background-color: rgba(137, 43, 226, 0.548);
+  border-radius: 5px;
+  box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.3);
+}
+#frmQuenMatKhau > div > h1 {
+  text-align: center;
+}
+
+#frmQuenMatKhau > #table_quen > div:not(.Meseage) {
+  margin: 5px;
+  padding: 0;
+  height: 30px;
+  margin: 0;
+  padding: 0;
+}
+label {
+  display: inline-block;
+  width: 30%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  align-content: center;
+  font-size: 18px;
+}
+input {
+  width: 69%;
+  height: 100%;
+}
+#control {
+  text-align: center;
+  align-content: center;
+}
+#control > button {
+  width: 30%;
+  height: 100%;
+  font-size: 18px;
+  background-color: rgb(21, 182, 21);
+  border: 1px solid rgb(21, 182, 21);
+  color: white;
+  border-radius: 5px;
+}
+#frmQuenMatKhau > #table_quen > div:not(#control) {
+  margin-bottom: 10px;
+}
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+  #frmQuenMatKhau {
+    border: 1px solid rgba(137, 43, 226, 0.548);
+    width: 58%;
+    padding: 20px;
+    color: white;
+    background-color: rgba(137, 43, 226, 0.548);
+    border-radius: 5px;
+    box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.3);
+    height: 68%;
+  }
+  #frmQuenMatKhau > div > h1 {
+    text-align: center;
+  }
+
+  #frmQuenMatKhau > #table_quen > div:not(.Meseage) {
+    height: auto;
+    margin: 0;
+    padding: 0;
+  }
+  label {
+    display: block;
+    margin: 0;
+    padding: 0;
+    align-content: center;
+    font-size: 18px;
+  }
+  input {
+    width: 100%;
+    height: 100%;
+  }
+  #control {
+    text-align: center;
+    align-content: center;
+  }
+  #control > button {
+    width: 40%;
+    height: 100%;
+    font-size: 12x;
+    background-color: rgb(21, 182, 21);
+    border: 1px solid rgb(21, 182, 21);
+    color: white;
+    border-radius: 5px;
+  }
+  #frmQuenMatKhau > #table_quen > div:not(#control) {
+    height: 30px;
+  }
+  #frmQuenMatKhau > div > h1 {
+    text-align: center;
+  }
+  #frmQuenMatKhau > #table_quen {
+    width: 100%;
+    height: auto;
+  }
+}

@@ -1,0 +1,156 @@
+<div id="mesLoi">
+  <i class="fas fa-times-circle" style="color: red"></i>
+  <p id="mes_text"></p>
+</div>
+<div id="mesthanh">
+  <i class="fas fa-check-circle" style="color: green"></i>
+  <p id="mes_thanh"></p>
+</div>
+
+<div class="nhapttct">
+  <!-- ==================== CỘT TRÁI: THÔNG TIN SINH VIÊN ==================== -->
+  <div class="left_nhapct">
+    <div><h2>Nhập thông tin sinh viên</h2></div>
+    <form action="" class="nhapThongTin">
+      <div>Mã sinh viên :</div>
+      <div>
+        <input
+          type="text"
+          name="txtMaSV"
+          id="txtMaSV"
+          placeholder="VD: 20127001"
+        />
+      </div>
+      <div class="msg Thugon" id="msgMaSV"></div>
+
+      <div>Họ và tên :</div>
+      <div>
+        <input
+          type="text"
+          name="txtHoTen"
+          id="txtHoTen"
+          placeholder="Nhập họ và tên"
+        />
+      </div>
+      <div class="msg Thugon" id="msgHoTen"></div>
+
+      <div>Giới tính :</div>
+      <div>
+        <select id="txtGioiTinh">
+          <option value="">-- Chọn giới tính --</option>
+          <option value="Nam">Nam</option>
+          <option value="Nữ">Nữ</option>
+          <option value="Khác">Khác</option>
+        </select>
+      </div>
+      <div class="msg Thugon" id="msgGioiTinh"></div>
+
+      <div>Ngày sinh :</div>
+      <div>
+        <input type="date" name="txtNgaySinh" id="txtNgaySinh" />
+      </div>
+      <div class="msg Thugon" id="msgNgaySinh"></div>
+
+      <div>Ngành học :</div>
+      <div>
+        <select name="txtNganhHoc" id="txtNganhHoc">
+          <option value="">-- Chọn ngành học --</option>
+        </select>
+      </div>
+      <div class="msg Thugon" id="msgNganhHoc"></div>
+
+      <div>Lớp hành chính :</div>
+      <div>
+        <select name="txtMaLopHC" id="txtMaLopHC">
+          <option value="">-- Chọn lớp hành chính --</option>
+        </select>
+      </div>
+      <div class="msg Thugon" id="msgMaLopHC"></div>
+
+      <div>Số điện thoại :</div>
+      <div>
+        <input
+          type="tel"
+          name="txtSDT"
+          id="txtSDT"
+          placeholder="VD: 0901234567"
+        />
+      </div>
+      <div class="msg Thugon" id="msgSDT"></div>
+
+      <div>Email :</div>
+      <div>
+        <input
+          type="email"
+          name="txtEmail"
+          id="txtEmail"
+          placeholder="example@gmail.com"
+        />
+      </div>
+      <div class="msg Thugon" id="msgEmail"></div>
+
+      <div>Địa chỉ :</div>
+      <div>
+        <input
+          type="text"
+          name="txtDiaChi"
+          id="txtDiaChi"
+          placeholder="Nhập địa chỉ thường trú"
+        />
+      </div>
+      <div class="msg Thugon" id="msgDiaChi"></div>
+
+      <div>Trạng thái :</div>
+      <div>
+        <select id="txtTrangThai">
+          <option value="Đang học">Đang học</option>
+          <option value="Bảo lưu">Bảo lưu</option>
+          <option value="Thôi học">Thôi học</option>
+          <option value="Tốt nghiệp">Tốt nghiệp</option>
+        </select>
+      </div>
+      <div class="msg Thugon" id="msgTrangThai"></div>
+
+      <div class="Thugon">
+        <button type="button" id="btnluu">Lưu</button>
+        <button type="button" id="btnsua">Sửa</button>
+        <button type="button" id="btnThoat">Thoát</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ==================== CỘT PHẢI: BẢNG CHỌN NGÀNH HỌC (3 CỘT) ==================== -->
+  <div class="right_nhapct">
+    <div>
+      <h2>Chọn ngành học</h2>
+      <i
+        class="fa-solid fa-xmark"
+        id="btnclose"
+        style="color: #dc3545; font-size: 20px; cursor: pointer"
+      ></i>
+    </div>
+    <div>
+      <input
+        type="text"
+        name="TimKiem"
+        id="TimKiem"
+        placeholder="Tìm kiếm ngành học..."
+      />
+      <button type="button" id="btntimkiem">Tìm kiếm</button>
+    </div>
+    <div>
+      <table class="DanhSachKhoa">
+        <thead>
+          <tr>
+            <th>Mã ngành</th>
+            <th>Tên ngành</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="dsNganh_display">
+          <!-- Dữ liệu ngành sẽ được load bằng JS -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

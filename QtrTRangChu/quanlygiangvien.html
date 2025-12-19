@@ -1,0 +1,66 @@
+<div class="container_giangvien">
+  <div class="qlgiangvien">
+    <div class="qlRow qlRowHead">
+      <div>
+        <i class="fa-solid fa-chalkboard-teacher"></i> Quản lý giảng viên
+      </div>
+      <div>
+        <button><i class="fa-solid fa-file-export"></i> Nhập Excel</button
+        ><button id="btnThem" data-role="NhapGiangVien">
+          <i class="fa-solid fa-plus"></i> Thêm GIảng Viên
+        </button>
+      </div>
+    </div>
+    <div class="qlRow qlRowSearch">
+      <input
+        type="text"
+        name="search_"
+        id="search_"
+        placeholder="Nhấp vào đây để tìm kiếm..."
+      />
+    </div>
+    <div class="qlRowBody">
+      <table id="tblGiangVien" cellpadding="8" class="table_GV">
+        <thead>
+          <tr>
+            <th>Mã giảng viên</th>
+            <th>Họ tên</th>
+            <th>Giới tính</th>
+            <th>Ngày sinh</th>
+            <th>email</th>
+            <th>SDT</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody id="tblGiangVien_">
+          <tr>
+            <td>Nguyễn Văn A</td>
+            <td>Nam</td>
+            <td>1985-04-12</td>
+            <td>Thạc sĩ</td>
+            <td>Giảng viên</td>
+            <td>CNTT</td>
+            <td>
+              <button class="btnEdit">
+                <i class="cli fa-solid fa-pen"></i>
+              </button>
+              <button class="btnDelete">
+                <i class="fa-solid fa-trash-can cli"></i>
+              </button>
+              <button class="btnView">
+                <i class="fa-solid fa-circle-info cli"></i>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="qlRow qlRowFooter">
+      <div>Hiển thị <b>1-4</b> giảng viên trong <b>48</b> giảng viên</div>
+      <div>
+        <button type="button">Trước</button>
+        <button type="button">Sau</button>
+      </div>
+    </div>
+  </div>
+</div>

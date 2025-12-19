@@ -1,0 +1,74 @@
+<div class="container_giangvien">
+  <div class="qlgiangvien">
+    <!-- Tiêu đề và nút thêm -->
+    <div class="qlRow qlRowHead">
+      <div>
+        <i class="fa-solid fa-users-rectangle"></i> Quản lý lớp hành chính
+      </div>
+      <div>
+        <button><i class="fa-solid fa-file-export"></i> Nhập Excel</button>
+        <button id="btnThem" data-role="nhapLopHC">
+          <i class="fa-solid fa-plus"></i> Thêm lớp hành chính
+        </button>
+      </div>
+    </div>
+
+    <!-- Ô tìm kiếm -->
+    <div class="qlRow qlRowSearch">
+      <input
+        type="text"
+        name="search_"
+        id="search_"
+        placeholder="Nhấp vào đây để tìm kiếm lớp hành chính..."
+      />
+    </div>
+
+    <!-- Bảng danh sách lớp hành chính -->
+    <div class="qlRowBody">
+      <table id="tblLopHC" cellpadding="8" class="table_GV">
+        <thead>
+          <tr>
+            <th>Mã lớp HC</th>
+            <th>Tên lớp HC</th>
+            <th>Ngành học</th>
+            <th>Sĩ số</th>
+            <th>Năm nhập học</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody id="tblLopHC_">
+          <!-- Dữ liệu mẫu -->
+          <tr>
+            <td>D23CQCN01</td>
+            <td>D23CQCN01 - Công nghệ thông tin</td>
+            <td>Công nghệ thông tin</td>
+            <td>68</td>
+            <td>70</td>
+            <td>2023</td>
+            <td>
+              <button class="btnEdit" title="Sửa">
+                <i class="cli fa-solid fa-pen"></i>
+              </button>
+              <button class="btnDelete" title="Xóa">
+                <i class="fa-solid fa-trash-can cli"></i>
+              </button>
+              <button class="btnView" title="Xem chi tiết">
+                <i class="fa-solid fa-circle-info cli"></i>
+              </button>
+            </td>
+          </tr>
+          <!-- Các dòng khác sẽ được load bằng JS -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Phân trang -->
+    <div class="qlRow qlRowFooter">
+      <div>Hiển thị <b>1-10</b> lớp hành chính trong <b>32</b> lớp</div>
+      <div>
+        <button type="button">Trước</button>
+        <button type="button">Sau</button>
+      </div>
+    </div>
+  </div>
+</div>

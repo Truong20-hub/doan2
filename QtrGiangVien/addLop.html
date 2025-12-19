@@ -1,0 +1,108 @@
+<div class="FormnhapLop">
+  <form id="addClassForm">
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="code">Mã môn học *</label>
+        <input
+          type="text"
+          id="code"
+          name="code"
+          placeholder="VD: INT3306"
+          required
+        />
+      </div>
+      <div class="form-group">
+        <label for="name">Tên môn học *</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="VD: Lập trình Web"
+          required
+        />
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="credits">Số tín chỉ</label>
+        <input
+          type="number"
+          id="credits"
+          name="credits"
+          min="1"
+          max="6"
+          value="3"
+        />
+      </div>
+      <div class="form-group">
+        <label for="maxStudents"
+          >Số lượng tối đa (để trống = không giới hạn)</label
+        >
+        <input
+          type="number"
+          id="maxStudents"
+          name="maxStudents"
+          min="1"
+          placeholder="VD: 70"
+        />
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="room">Phòng học</label>
+        <input type="text" id="room" name="room" placeholder="VD: B1.204" />
+      </div>
+      <div class="form-group">
+        <label for="session">Ca học</label>
+        <select id="session" name="session">
+          <option value="Ca 1 (7h00 - 9h30)">Ca 1 (7h00 - 9h30)</option>
+          <option value="Ca 2 (8h40 - 11h10)">Ca 2 (8h40 - 11h10)</option>
+          <option value="Ca 3 (10h20 - 12h50)">Ca 3 (10h20 - 12h50)</option>
+          <option value="Ca 4 (13h30 - 16h00)">Ca 4 (13h30 - 16h00)</option>
+          <option value="Ca 5 (15h10 - 17h40)">Ca 5 (15h10 - 17h40)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="semester">Học kỳ</label>
+        <select id="semester" name="semester">
+          <option value="Học kỳ I - 2025/2026" selected>
+            Học kỳ I - 2025/2026
+          </option>
+          <option value="Học kỳ II - 2025/2026">Học kỳ II - 2025/2026</option>
+          <option value="Học kỳ hè - 2025">Học kỳ hè - 2025</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="note">Ghi chú (nếu có)</label>
+        <input
+          type="text"
+          id="note"
+          name="note"
+          placeholder="VD: Lớp dành cho sinh viên K67"
+        />
+      </div>
+    </div>
+
+    <div class="btn-group">
+      <button
+        type="button"
+        class="btn btn-cancel"
+        style="background-color: rgba(0, 0, 0, 0.483)"
+      >
+        Hủy bỏ
+      </button>
+      <button
+        type="submit"
+        class="btn btn-create"
+        style="background-color: green; border: 1px solid green"
+      >
+        Tạo lớp & Mở đăng ký ngay
+      </button>
+    </div>
+  </form>
+</div>

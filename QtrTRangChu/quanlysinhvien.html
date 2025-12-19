@@ -1,0 +1,75 @@
+<div class="container_giangvien">
+  <div class="qlgiangvien">
+    <!-- Tiêu đề và nút thêm -->
+    <div class="qlRow qlRowHead">
+      <div><i class="fa-solid fa-user-graduate"></i> Quản lý sinh viên</div>
+      <div>
+        <button><i class="fa-solid fa-file-export"></i> Nhập Excel</button>
+        <button id="btnThem" data-role="nhapSinhVien">
+          <i class="fa-solid fa-plus"></i> Thêm Sinh Viên
+        </button>
+      </div>
+    </div>
+
+    <!-- Ô tìm kiếm -->
+    <div class="qlRow qlRowSearch">
+      <input
+        type="text"
+        name="search_"
+        id="search_"
+        placeholder="Nhấp vào đây để tìm kiếm sinh viên..."
+      />
+    </div>
+
+    <!-- Bảng danh sách sinh viên -->
+    <div class="qlRowBody">
+      <table id="tblGiangVien" cellpadding="8" class="table_GV">
+        <thead>
+          <tr>
+            <th>Mã sinh viên</th>
+            <th>Họ tên</th>
+            <th>Giới tính</th>
+            <th>Ngày sinh</th>
+            <th>Ngành học</th>
+            <th>Lớp HC</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody id="tblGiangVien_">
+          <!-- Dữ liệu mẫu -->
+          <tr>
+            <td>20127001</td>
+            <td>Nguyễn Văn An</td>
+            <td>Nam</td>
+            <td>15/05/2002</td>
+            <td>Công nghệ thông tin</td>
+            <td>D23CQCN01</td>
+            <td>Đang học</td>
+            <td>
+              <button class="btnEdit" title="Sửa">
+                <i class="cli fa-solid fa-pen"></i>
+              </button>
+              <button class="btnDelete" title="Xóa">
+                <i class="fa-solid fa-trash-can cli"></i>
+              </button>
+              <button class="btnView" title="Xem chi tiết">
+                <i class="fa-solid fa-circle-info cli"></i>
+              </button>
+            </td>
+          </tr>
+          <!-- Các dòng khác sẽ được load bằng JS -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Phân trang -->
+    <div class="qlRow qlRowFooter">
+      <div>Hiển thị <b>1-10</b> sinh viên trong <b>256</b> sinh viên</div>
+      <div>
+        <button type="button">Trước</button>
+        <button type="button">Sau</button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,268 @@
+<div class="bd-container" id="bdContainer">
+  <div class="btn-back-class" id="btnBackClass">
+    <i class="fas fa-arrow-left icon-back" id="iconBack"></i> Quay về lớp
+  </div>
+
+  <!-- Thanh chức năng -->
+  <div class="bd-toolbar" id="bdToolbar">
+    <button
+      type="button"
+      id="btnAddStudent"
+      style="
+        background-color: #2ecc71;
+        color: #ffffff;
+        border: 1px solid #2ecc71;
+      "
+    >
+      <i class="fas fa-user-plus"></i> Thêm sinh viên
+    </button>
+
+    <button
+      type="button"
+      id="btnAddColumn"
+      style="
+        background-color: #3498db;
+        color: #ffffff;
+        border: 1px solid #3498db;
+      "
+    >
+      <i class="fas fa-plus-circle"></i> Thêm cột điểm
+    </button>
+
+    <button
+      type="button"
+      id="btnSaveData"
+      style="
+        background-color: #f39c12;
+        color: #ffffff;
+        border: 1px solid #f39c12;
+      "
+    >
+      <i class="fas fa-save"></i> Lưu dữ liệu
+    </button>
+
+    <button
+      type="button"
+      id="btnExportData"
+      style="
+        background-color: #9b59b6;
+        color: #ffffff;
+        border: 1px solid #9b59b6;
+      "
+    >
+      <i class="fas fa-file-export"></i> Xuất dữ liệu
+    </button>
+  </div>
+  <div id="formContainer">
+    <div class="form-row">
+      <!-- Tiêu đề -->
+      <div class="form-title">
+        <i class="fas fa-user-plus"></i>
+        <span>Thêm sinh viên</span>
+      </div>
+
+      <input type="text" placeholder="Nhập mã sinh viên" />
+      <input type="text" placeholder="Nhập họ tên" />
+
+      <button
+        type="button"
+        style="
+          background-color: #3498db;
+          color: #ffffff;
+          border: 1px solid #3498db;
+        "
+      >
+        Thêm
+      </button>
+    </div>
+  </div>
+
+  <!-- Bảng điểm -->
+  <div class="bd-table-wrapper" id="bdTableWrapper">
+    <table class="bd-table" id="gradingTable">
+      <!-- Header -->
+      <thead class="bd-table-head">
+        <tr class="bd-header-row">
+          <th class="col-student-id">Mã SV</th>
+          <th class="col-student-name">Họ và tên</th>
+
+          <th class="col-score center">
+            <div class="score-header">
+              <span class="score-title">Điểm chuyên cần</span>
+              <div class="score-actions">
+                <span class="score-weight">(10%)</span>
+                <button class="btn btn-delete-column">
+                  <i class="fas fa-trash-alt"></i>
+                </button>
+              </div>
+            </div>
+          </th>
+
+          <th class="col-score center">
+            <div class="score-header">
+              <span class="score-title">Điểm giữa kỳ</span>
+              <div class="score-actions">
+                <span class="score-weight">(30%)</span>
+                <button class="btn btn-delete-column">
+                  <i class="fas fa-trash-alt"></i>
+                </button>
+              </div>
+            </div>
+          </th>
+
+          <th class="col-score center">
+            <div class="score-header">
+              <span class="score-title">Điểm cuối kỳ</span>
+              <div class="score-actions">
+                <span class="score-weight">(60%)</span>
+                <button class="btn btn-delete-column">
+                  <i class="fas fa-trash-alt"></i>
+                </button>
+              </div>
+            </div>
+          </th>
+
+          <th class="col-average center">Điểm TB</th>
+          <th class="col-actions center">Thao tác</th>
+        </tr>
+      </thead>
+
+      <!-- Body -->
+      <tbody class="bd-table-body" id="tableBody">
+        <tr class="bd-row">
+          <td class="student-id"><strong>SV001</strong></td>
+          <td class="student-name">Nguyễn Văn A</td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+            />
+          </td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+            />
+          </td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+            />
+          </td>
+
+          <td class="center col-average">8.35</td>
+
+          <td class="center">
+            <button class="btn btn-delete-row">
+              <i class="fas fa-trash-alt"></i>
+            </button>
+          </td>
+        </tr>
+        <tr class="bd-row">
+          <td class="student-id"><strong>SV004</strong></td>
+          <td class="student-name">Phạm Thị D</td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+              placeholder="-"
+            />
+          </td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+              placeholder="-"
+            />
+          </td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+              placeholder="-"
+            />
+          </td>
+
+          <td class="center col-average">-</td>
+
+          <td class="center">
+            <button class="btn btn-delete-row">
+              <i class="fas fa-trash-alt"></i>
+            </button>
+          </td>
+        </tr>
+
+        <tr class="bd-row">
+          <td class="student-id"><strong>SV005</strong></td>
+          <td class="student-name">Hoàng Văn E</td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+              placeholder="-"
+            />
+          </td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+              placeholder="-"
+            />
+          </td>
+
+          <td class="center">
+            <input
+              type="number"
+              class="input-score"
+              min="0"
+              max="10"
+              step="0.1"
+              placeholder="-"
+            />
+          </td>
+
+          <td class="center col-average">-</td>
+
+          <td class="center">
+            <button class="btn btn-delete-row">
+              <i class="fas fa-trash-alt"></i>
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

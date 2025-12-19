@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../fontawesome-free-6.7.2-web/css/all.css" />
+  </head>
+
+  <body>
+    <div id="container">
+      <!-- LEFT MENU -->
+      <div id="left">
+        <div id="menu">
+          <ul>
+            <!-- TRANG CHỦ -->
+            <li data-role="trang_chu" class="tag_trangchu">
+              <p><i class="fa fa-home"></i> Trang chủ</p>
+            </li>
+
+            <!-- SEARCH -->
+            <li class="Search_li" data-role="tim_kiem">
+              <div>
+                <input type="text" />
+                <i class="fa fa-search"></i>
+              </div>
+            </li>
+
+            <!-- THÔNG TIN TÀI KHOẢN -->
+            <li data-role="thongtintaikhoan" class="tag">
+              <i class="fa-solid fa-circle-user"></i> Thông tin tài khoản
+            </li>
+
+            <!-- DANH MỤC CƠ BẢN -->
+            <li class="tagTrung" data-role="danhmuc">
+              <i class="fa-brands fa-elementor"></i> Quản lý danh mục cơ bản
+              <i class="fa-solid fa-chevron-down"></i>
+            </li>
+
+            <ul>
+              <li data-role="quanlykhoa" class="tag">
+                <i class="fa-solid fa-building"></i> Quản lý Khoa
+              </li>
+
+              <li data-role="quanlynganh" class="tag">
+                <i class="fa-solid fa-book-open"></i> Quản lý ngành
+              </li>
+
+              <li data-role="quanlymonhoc" class="tag">
+                <i class="fa-solid fa-book"></i> Quản lý môn học
+              </li>
+
+              <li data-role="quanlylophoc" class="tag">
+                <i class="fa-solid fa-users"></i> Quản lý lớp học
+              </li>
+            </ul>
+
+            <!-- QUẢN LÝ ĐỐI TƯỢNG -->
+            <li class="tagTrung" data-role="doi-tuong">
+              <i class="fa-solid fa-address-book"></i> Quản lý đối tượng
+              <i class="fa-solid fa-chevron-down"></i>
+            </li>
+
+            <ul>
+              <li data-role="quanlygiangvien" class="tag">
+                <i class="fa-solid fa-chalkboard-user"></i> Quản lý giảng viên
+              </li>
+
+              <li data-role="quanlysinhvien" class="tag">
+                <i class="fa-solid fa-user-graduate"></i> Quản lý sinh viên
+              </li>
+
+              <li data-role="quanlytaikhoan" class="tag">
+                <i class="fa-solid fa-user-check"></i> Quản lý tài khoản
+              </li>
+            </ul>
+
+            <!-- QUẢN LÝ HỌC TẬP -->
+            <li class="tagTrung" data-role="hoctap">
+              <i class="fa-solid fa-school"></i> Quản lý học tập
+              <i class="fa-solid fa-chevron-down"></i>
+            </li>
+
+            <ul>
+              <li data-role="quanlylichhoc" class="tag">
+                <i class="fa-solid fa-calendar"></i> Quản lý lịch học
+              </li>
+
+              <li data-role="quanlylichthi" class="tag">
+                <i class="fa-solid fa-calendar-days"></i> Quản lý lịch thi
+              </li>
+
+              <li data-role="quanlydangky" class="tag">
+                <i class="fa-solid fa-book-medical"></i> Quản lý đăng ký học
+                phần
+              </li>
+            </ul>
+
+            <!-- QUẢN LÝ ĐÁNH GIÁ -->
+            <li class="tagTrung" data-role="danh-gia">
+              <i class="fa-solid fa-star-half-stroke"></i> Quản lý đánh giá
+              <i class="fa-solid fa-chevron-down"></i>
+            </li>
+
+            <ul>
+              <li data-role="quanlydiemdanh" class="tag">
+                <i class="fa-solid fa-user-check"></i> Quản lý điểm danh
+              </li>
+
+              <li data-role="ketquahoctap" class="tag">
+                <i class="fa-solid fa-chart-column"></i> Quản lý kết quả học tập
+              </li>
+            </ul>
+
+            <!-- PHÒNG HỌC -->
+            <li data-role="phonghoc" class="tag">
+              <i class="fa-solid fa-school-flag"></i> Quản lý phòng học
+            </li>
+
+            <!-- THỐNG KÊ -->
+            <li data-role="thongke" class="tag">
+              <i class="fa-solid fa-chart-line"></i> Thống kê, báo cáo
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TOP BAR -->
+      <div class="right">
+        <div id="top" class="boxShaDow">
+          <div>
+            <div>
+              <h2><i class="fas fa-tachometer-alt"></i> HỆ THỐNG QUẢN LÝ</h2>
+            </div>
+
+            <div class="Giua">
+              <div>
+                <div>
+                  <i class="fas fa-user"></i>
+
+                  <b>Dangtruong</b>
+                </div>
+              </div>
+
+              <div class="Menu_child" id="btnMenu_child">
+                <i class="fas fa-caret-down"></i>
+              </div>
+
+              <ul class="Drop-down">
+                <li>Tài khoản :Admin</li>
+                <li><a href="../Dangnhap/index.html">Đăng xuất</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div id="bottom" data-page="thongtintaikhoan"></div>
+        <div class="nhaptt" id="formNhapKhoa"></div>
+      </div>
+    </div>
+    <!-- CONTENT -->
+
+    <!-- SCRIPT -->
+    <script>
+      const view_ct = document.querySelector(
+        "#top > div > div:last-child > .Menu_child > img"
+      );
+      const logo = document.querySelector("#top > div > div:first-child");
+      const menuChild = document.querySelector(
+        "#top > div > div:last-child > ul"
+      );
+      const click_out = document.querySelector("#bottom > .click-out");
+      const Menu_tag = document.querySelector("#left");
+      const container = document.querySelector("#container");
+      const archery = document.querySelector("#bottom > div > img");
+
+      const tagDMdad = document.querySelectorAll(".tagTrung");
+      const ulchild = document.querySelectorAll("#menu > ul > ul");
+    </script>
+
+    <script src="../Dal/Nghanh.js"></script>
+    <script src="../Dal/MonHoc.js"></script>
+    <script src="../Dal/Khoa.js"></script>
+    <script src="../Dal/GiangVien.js"></script>
+    <script src="../Dal/TaiKhoan.js"></script>
+    <script src="../QtrTRangChu/main.js"></script>
+  </body>
+</html>

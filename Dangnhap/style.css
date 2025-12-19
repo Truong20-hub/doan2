@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+#container {
+  width: 100%;
+  justify-items: center;
+  align-content: center;
+  border: 1px solid black;
+  height: 100vh;
+  background-image: url("/Dangnhap/img/phongNen.png");
+}
+#frmDangnhap {
+  width: 450px;
+  border: 1px solid rgba(137, 43, 226, 0.548);
+  height: 350px;
+  padding: 20px;
+  background-color: rgba(137, 43, 226, 0.548);
+  border-radius: 5%;
+  color: white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+table {
+  width: 100%;
+  height: 100%;
+
+  padding: 10px;
+}
+table,
+tr,
+td {
+  border-collapse: collapse;
+  margin: 0;
+  padding: 0;
+}
+table tr td > h1 {
+  text-align: center;
+
+  display: block;
+}
+tr {
+  width: 100%;
+}
+.TR_Tong > td:first-child {
+  width: 25%;
+  font-size: 18px;
+}
+.TR_Tong {
+  font-size: 18px;
+}
+.TR_Tong > td:last-child > input {
+  width: 100%;
+  height: 40px;
+  font-size: 18px;
+}
+.TR_Tong > td:last-child > button:first-child {
+  width: 49%;
+  height: 40px;
+  background-color: rgb(21, 182, 21);
+  color: white;
+  border: none;
+}
+.TR_Tong > td:last-child > button:last-child {
+  width: 49%;
+  height: 40px;
+  background-color: rgb(21, 182, 21);
+  color: white;
+  border: none;
+}
+.TR_Tong > td:last-child > button {
+  font-size: 16px;
+  border-radius: 10px;
+}
+.TR_Tong > td:last-child {
+  width: 75%;
+}
+.coltrol {
+  width: 100%;
+}
+table tr:last-child {
+  text-align: center;
+  height: 50px;
+}
+.tail td > a {
+  font-size: 18px;
+  color: white;
+  display: inline-block;
+}

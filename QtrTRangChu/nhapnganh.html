@@ -1,0 +1,86 @@
+<div id="mesLoi">
+  <i class="fas fa-times-circle" style="color: red"></i>
+  <!-- vòng tròn đỏ với X -->
+  <p id="mes_text">t</p>
+</div>
+<div id="mesthanh">
+  <i class="fas fa-check-circle" style="color: green"></i>
+
+  <!-- vòng tròn đỏ với X -->
+  <p id="mes_thanh">t</p>
+</div>
+<div class="nhapttct">
+  <div class="left_nhapct">
+    <div><h2>Nhập thông tin</h2></div>
+    <form action="" class="nhapThongTin">
+      <div>Mã ngành:</div>
+      <div>
+        <input type="text" name="txtMaNganh" id="txtMaNganh" />
+      </div>
+      <div class="msg Thugon" id="msgMaNganh"></div>
+
+      <div>Tên ngành :</div>
+      <div>
+        <input type="text" name="txtTenNganh" id="txtTenNganh" />
+      </div>
+      <div class="msg Thugon" id="msgTenNganh"></div>
+
+      <div>Mã khoa :</div>
+      <div>
+        <select name="" id="txtMaKhoa"></select>
+      </div>
+      <div class="msg Thugon" id="msgMakhoa"></div>
+
+      <div>Trình độ đào tạo:</div>
+      <div id="txtTrinhDoDaoTao">
+        <label
+          ><input type="radio" name="txtTrinhDoDaoTao" value="dai hoc" />dai
+          hoc</label
+        >
+        <label for=""
+          ><input type="radio" name="txtTrinhDoDaoTao" value="cao dang" />cao
+          dang</label
+        >
+        <label for=""
+          ><input type="radio" name="txtTrinhDoDaoTao" value="trung cap" />trung
+          cap</label
+        >
+      </div>
+      <div class="msg Thugon" id="msgTrinhDoDaoTao"></div>
+
+      <div class="Thugon">
+        <button type="button" id="btnluu">lưu</button>
+        <button type="button" id="btnsua">sửa</button>
+        <button type="button" id="btnThoat">Thoát</button>
+      </div>
+    </form>
+  </div>
+  <div class="right_nhapct">
+    <div>
+      <h2>Chọn Khoa</h2>
+      <i
+        class="fa-solid fa-xmark"
+        id="btnclose"
+        style="color: #dc3545; font-size: 20px"
+      ></i>
+    </div>
+    <div>
+      <input type="text" name="TimKiem" id="TimKiem" />
+      <button type="button" id="btntimkiem">Tìm kiếm</button>
+    </div>
+    <div>
+      <table class="DanhSachKhoa">
+        <thead>
+          <tr>
+            <th>maKhoa</th>
+            <th>tenKhoa</th>
+            <th>action</th>
+          </tr>
+        </thead>
+        <tbody id="dskhoa_display">
+          <tr></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

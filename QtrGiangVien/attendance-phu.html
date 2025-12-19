@@ -1,0 +1,134 @@
+<div class="attendance-page">
+  <div class="attendance-card">
+    <!-- Header -->
+    <div class="attendance-header">
+      <div class="back-to-class" id="back-to-class">Quay lại lớp học</div>
+      <div class="class-title"><b>INT306 - Lập Trình Website</b></div>
+    </div>
+
+    <!-- Date -->
+    <div class="attendance-date">
+      <div>
+        <span class="date-label"><b>Ngày Điểm danh:</b></span>
+        <h3 class="date-value" style="color: rgb(11, 65, 127)">12/13/2025</h3>
+      </div>
+    </div>
+
+    <!-- Action buttons -->
+    <div class="attendance-actions">
+      <div>
+        <button
+          class="btn btn-present"
+          style="background-color: #8d0714; border: 1px solid #8d0714"
+        >
+          Tất cả vắng
+        </button>
+        <button
+          class="btn btn-present"
+          style="background-color: #dc3545; border: 1px solid #dc3545"
+        >
+          Tất cả Muộn
+        </button>
+        <button
+          class="btn btn-present"
+          style="background-color: #17a2b8; border: 1px solid #17a2b8"
+        >
+          Tất cả có phép
+        </button>
+        <button
+          class="btn btn-present"
+          style="
+            background-color: rgb(173, 194, 79);
+            border: 1px solid rgb(173, 194, 79);
+          "
+        >
+          Tất cả có mặt
+        </button>
+        <button
+          class="btn btn-late"
+          style="background-color: #28a745; border: 1px solid #28a745"
+        >
+          Lưu điểm danh
+        </button>
+      </div>
+    </div>
+
+    <!-- Table -->
+    <div class="attendance-table-wrapper">
+      <div>
+        <table class="table table-hover align-middle" id="bangDiemDanh">
+          <thead class="table-light">
+            <tr>
+              <th width="5%">STT</th>
+              <th width="12%">Mã SV</th>
+              <th width="25%">Họ và tên</th>
+              <th width="10%" class="text-center">
+                <input
+                  type="checkbox"
+                  id="checkCoMat"
+                  title="Chọn tất cả có mặt"
+                />
+                Có mặt
+              </th>
+              <th width="10%" class="text-center">Vắng</th>
+              <th width="10%" class="text-center">Có phép</th>
+              <th width="10%" class="text-center">Muộn</th>
+              <th width="18%">Ghi chú</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>20210001</td>
+              <td>Nguyễn Văn An</td>
+              <td class="text-center">
+                <input type="radio" name="dd_1" value="comat" checked />
+              </td>
+              <td class="text-center">
+                <input type="radio" name="dd_1" value="vang" />
+              </td>
+              <td class="text-center">
+                <input type="radio" name="dd_1" value="cophep" />
+              </td>
+              <td class="text-center">
+                <input type="radio" name="dd_1" value="muon" />
+              </td>
+              <td>
+                <input
+                  type="text"
+                  class="form-control form-control-sm"
+                  placeholder="Ghi chú..."
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>20210002</td>
+              <td>Trần Thị Bình</td>
+              <td class="text-center">
+                <input type="radio" name="dd_2" value="comat" />
+              </td>
+              <td class="text-center">
+                <input type="radio" name="dd_2" value="vang" checked />
+              </td>
+              <td class="text-center">
+                <input type="radio" name="dd_2" value="cophep" />
+              </td>
+              <td class="text-center">
+                <input type="radio" name="dd_2" value="muon" />
+              </td>
+              <td>
+                <input
+                  type="text"
+                  class="form-control form-control-sm"
+                  value="Nghỉ ốm"
+                />
+              </td>
+            </tr>
+            <!-- Lặp lại cho các sinh viên khác -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

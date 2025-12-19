@@ -1,0 +1,749 @@
+* {
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+:root {
+  --onecolor: #3b5988;
+  --secound: #5689dab8;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #efefef;
+}
+.head {
+  width: 100%;
+  height: auto;
+}
+.head > #anh {
+  width: 100%;
+  background-image: url(../img/image.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 120px;
+  align-content: center;
+  padding-left: 7%;
+}
+.head > #anh > img {
+  width: 60%;
+  height: 90%;
+}
+nav {
+  background-color: var(--onecolor);
+  width: 100%;
+  height: 50px;
+  display: flex;
+  gap: 20px;
+  padding-left: 6%;
+}
+nav > a {
+  text-decoration: none;
+  color: white;
+  height: 100%;
+  align-content: center;
+  display: inline-block;
+  width: 11%;
+  text-align: center;
+}
+nav > a:last-child {
+  margin-left: 15%;
+}
+nav > a:hover {
+  background-color: var(--secound);
+}
+.box_ic {
+  font-size: 20px;
+  font-weight: 0;
+  color: white;
+  transform: translateY(4px);
+}
+main[data-page="home"] {
+  width: 100%;
+  height: 100vh;
+  justify-items: center;
+}
+main[data-page="home"] > div {
+  width: 90%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* Chạy chữ */
+main[data-page="home"] > div > .marquee {
+  width: 100%;
+  overflow: hidden;
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+main[data-page="home"] > div > .marquee > span {
+  width: 100%;
+  display: inline-block;
+  animation-name: moveText;
+  animation-delay: 2s;
+  animation-duration: 12s;
+  animation-timing-function: linear;
+  animation-direction: inherit;
+  animation-iteration-count: infinite;
+}
+@keyframes moveText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Các khối chung (tin tức, thông báo, video) */
+main[data-page="home"] > div > div {
+  border: 1px solid #dcdcdc;
+  background-color: white;
+}
+
+/* Các dòng tin/thông báo (không phải tiêu đề và không phải "Xem thêm") */
+main[data-page="home"]
+  > div
+  > div:not(.video-block)
+  > div:not(div:first-child):not(div:last-child) {
+  width: 100%;
+  height: 100px;
+  padding: 1%;
+  display: flex;
+  border-top: 1px dashed black;
+}
+main[data-page="home"]
+  > div
+  > div:not(.video-block)
+  > div:not(div:first-child):not(div:last-child)
+  > .thumb {
+  width: 25%;
+  height: 100%;
+}
+main[data-page="home"]
+  > div
+  > div:not(.video-block)
+  > div:not(div:first-child):not(div:last-child)
+  > .content {
+  width: 75%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.content > h4 {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 75%;
+}
+.content > h4 > a {
+  text-decoration: none;
+  display: inline-block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+.content > span {
+  text-align: right;
+}
+
+/* Ảnh thumbnail */
+main[data-page="home"]
+  > div
+  > div:not(.video-block)
+  > div:not(div:first-child):not(div:last-child)
+  > .thumb
+  > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Khối Tin tức */
+.news-block {
+  border-top: 5px solid yellow;
+}
+.news-block > div:first-child {
+  width: 100%;
+  height: 50px;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+  align-content: center;
+  padding-left: 7%;
+}
+.news-block > div:last-child {
+  width: 100%;
+  height: 30px;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  align-content: center;
+  border-top: 1px dashed black;
+}
+.news-block > div:last-child > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  align-content: center;
+  text-align: right;
+}
+
+/* Khối Thông báo */
+.notify-block {
+  border-top: 5px solid green;
+}
+.notify-block > div:first-child {
+  width: 100%;
+  height: 50px;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+  align-content: center;
+  padding-left: 7%;
+}
+.notify-block > div:last-child {
+  width: 100%;
+  height: 30px;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  align-content: center;
+  border-top: 1px dashed black;
+}
+.notify-block > div:last-child > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  align-content: center;
+  text-align: right;
+}
+
+/* Khối Video */
+.video-block {
+  border-top: 5px solid red;
+}
+.video-block > div:first-child {
+  width: 100%;
+  height: 50px;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+  align-content: center;
+  padding-left: 7%;
+}
+.video-block > div:last-child {
+  width: 100%;
+  height: 50%;
+  border: 1px solid black;
+}
+
+/* Icon trong tiêu đề */
+.icon {
+  transform: translateY(2px);
+  margin-right: 5px;
+}
+
+/* Footer (giữ nguyên như cũ của bạn) */
+footer {
+  width: 100%;
+  height: auto;
+  border: 1px solid #dcdcdc;
+  border-top: 5px solid #4782b2;
+  justify-items: center;
+}
+footer > div {
+  width: 98%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+footer > div > div > ul {
+  list-style-type: none;
+}
+footer > div > div > ul > li {
+  margin-bottom: 2px;
+}
+main[data-page="schedule"] {
+  height: 100vh;
+  border: 1px solid black;
+  justify-items: center;
+  align-content: center;
+  background-color: #1e293b;
+}
+.contaimer_view_lichhoc {
+  width: 90%;
+  height: 90%;
+}
+.contaimer_view_lichhoc > div:first-child {
+  height: 10%;
+
+  text-align: center;
+  align-content: center;
+}
+.thu_tong {
+  width: 100%;
+  height: 90%;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+.thu {
+  border: 1px solid #1e51db;
+  border-radius: 10px;
+  background-color: #1e293b;
+}
+.thu > div:not(.Tiet) {
+  height: 20%;
+  background-color: #1e51db;
+  border-radius: 10px 10px 0px 0px;
+}
+.thu > div:not(.Tiet) > div {
+  height: 50%;
+  width: 100%;
+  font-size: 25px;
+  color: white;
+  text-align: center;
+  align-content: center;
+}
+.contaimer_view_lichhoc > div:first-child > select {
+  font-size: 19px;
+  height: 70%;
+  width: 99%;
+  border-radius: 10px;
+}
+.Tiet {
+  width: 100%;
+  height: 80%;
+  padding: 5px;
+  justify-items: center;
+}
+.Tiet > div {
+  width: 90%;
+  height: 40%;
+  border-left: 10px solid #1cbfbc;
+  border-radius: 10px;
+  background-color: #4167cd;
+  padding: 5px;
+  transform: translateY(0px);
+  transition: transform 0.2 ease-in-out;
+}
+.Tiet > div:hover {
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+
+.Tiet > div > p {
+  color: white;
+  font-size: 19px;
+}
+/*
+  |-----------------------------------|
+  | TRANG LỊCH THI                    |
+  |                                   |
+  |-----------------------------------|
+*/
+main[data-page="exam-schedule"] {
+  height: 100vh;
+
+  width: 100%;
+  justify-items: center;
+  overflow-y: auto;
+}
+.containerExam {
+  width: 98%;
+  height: 100%;
+}
+.containerExam_view {
+  width: 100%;
+  height: 10%;
+
+  justify-items: center;
+  align-content: center;
+  margin-bottom: 20px;
+}
+.ThongTinLich {
+  width: 100%;
+  height: 90%;
+
+  display: grid;
+  grid-template-columns: repeat(3, 400px);
+  justify-content: space-between;
+}
+.ThongTinLich > div {
+  height: 500px;
+
+  border-radius: 10px;
+  border: 1px solid #1e51db;
+  background-color: #2150ca;
+}
+.TTlichHead > h2 {
+  height: 15%;
+
+  margin: 0;
+  text-align: center;
+  align-content: center;
+  color: white;
+  background-color: #183b92;
+  border-radius: 10px 10px 0px 0px;
+}
+.TTlichHead {
+  transform: translateY(0px);
+  transition: transform 0.2s ease-in-out;
+}
+.TTlichHead:hover {
+  transform: translateY(-5px);
+}
+.TTlichHead > div {
+  height: 85%;
+  border-radius: 0px 0px 10px 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.TTlichHead > div > div {
+  display: flex;
+
+  height: 20%;
+  justify-content: space-between;
+  border-bottom: 1px solid #3963d1;
+}
+
+.TTlichHead > div > div > * {
+  height: 100%;
+  margin: 0;
+  align-content: center;
+}
+.TTlichHead > div > div > strong {
+  color: white;
+}
+.TTlichHead > div > div > p {
+  color: #77e9fc;
+}
+.ThongTin {
+  width: 90%;
+  height: 90%;
+  border: 1px solid #1e51db;
+  text-align: center;
+  align-content: center;
+  font-size: 25px;
+  border-radius: 10px;
+  background-color: #1e51db;
+  color: white;
+}
+/* |-----------------------------------|
+  | TRANG KÊT qua                     |
+  |                                   |
+  |-----------------------------------| */
+main[data-page="result"] {
+  width: 100%;
+  height: auto;
+}
+.container_result {
+  width: 100%;
+  height: 100vh;
+
+  overflow-y: auto;
+  justify-items: center;
+  align-content: center;
+}
+.result_child {
+  width: 90%;
+  height: 98%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  overflow: hidden;
+}
+.result_child:hover {
+  overflow-y: auto;
+}
+#TenCaNhan {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.result_child > div {
+  width: 80%;
+  height: 48%;
+}
+.cd_TenCaNhan {
+  border: 1px solid #3c42d2;
+  display: flex;
+  justify-content: space-between;
+  height: 50%;
+  border-radius: 10px 10px 0px 0px;
+  background-color: #3c42d2;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.081);
+}
+.cd_TenCaNhan > div:first-child {
+  width: 15%;
+  justify-items: center;
+  align-content: center;
+}
+.cd_TenCaNhan > div:first-child > img {
+  width: 90%;
+  height: 90%;
+  border: 5px solid white;
+  display: block;
+  border-radius: 49%;
+}
+.cd_TenCaNhan > div:last-child {
+  width: 84%;
+  padding-left: 10px;
+  align-content: center;
+  color: white;
+}
+.cd_TenCaNhan > div:last-child > h1 {
+  margin: 0;
+}
+.cd_TenCaNhan_f {
+  height: 50%;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  align-items: center;
+  background-color: #f9fafb;
+}
+.cd_TenCaNhan_f > div {
+  text-align: center;
+  width: 20%;
+  height: 87%;
+  border: 1px solid white;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.208);
+}
+.cd_TenCaNhan_f > div > h2 {
+  margin: 0;
+}
+#danhSach_cd {
+  overflow: hidden;
+  border-radius: 10px;
+}
+#danhSach_cd:hover {
+  overflow-y: auto;
+}
+#danhSach_cd > div {
+  width: 100%;
+  height: 15%;
+}
+#danhSach_cd > div > h2 {
+  margin: 0;
+  height: 100%;
+  align-content: center;
+  text-align: center;
+  background-color: black;
+}
+#danhSach_cd > table {
+  height: auto;
+
+  width: 100%;
+  border-spacing: 0;
+}
+#danhSach_cd > table > thead tr {
+  height: 50px;
+  border: 1px solid black;
+  background-color: #f3f4f6;
+}
+#danhSach_cd > table > tbody tr {
+  height: 30px;
+}
+#danhSach_cd > table > tbody tr td {
+  text-align: center;
+  border-bottom: 1px solid #f3f4f6;
+  background-color: #f9fafb;
+}
+#danhSach_cd > table > tbody tr:hover td {
+  background-color: rgba(0, 0, 0, 0.354);
+}
+#danhSach_cd > table > thead tr th {
+  border-bottom: 3px solid #f3f4f6;
+}
+
+/*Trang Đăng kí học phần*/
+
+main[data-page="register-course"] {
+  height: 100vh;
+  width: 100%;
+  align-content: center;
+  justify-items: center;
+}
+.containerDangKiHP {
+  width: 90%;
+  height: 90%;
+  border: 1px solid white;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  position: relative;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.367);
+  overflow: hidden;
+}
+.containerDangKiHP:hover {
+  overflow-y: auto;
+}
+#HP_child_head {
+  border: 1px solid white;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+  margin-bottom: 20px;
+  box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.153);
+}
+#HP_child_head > div {
+  display: flex;
+
+  width: 100%;
+  height: 100%;
+}
+#HP_child_head > div > div:first-child {
+  width: 80%;
+  display: flex;
+}
+#HP_child_head > div > div:first-child > div:first-child {
+  width: 150px;
+  height: 150px;
+}
+#HP_child_head > div > div:first-child > div:first-child > img {
+  width: 98%;
+  height: 98%;
+  border-radius: 50%;
+  border: 5px solid white;
+  display: block;
+}
+#HP_child_head > div > div:first-child > div:last-child {
+  align-content: center;
+  padding-left: 20px;
+}
+#HP_child_head > div > div:last-child {
+  align-content: center;
+  padding-left: 10px;
+}
+#HP_child_Content {
+  display: flex;
+  height: 20%;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+#HP_child_Content > div {
+  align-content: center;
+  border: 1px solid white;
+  width: 20%;
+  text-align: center;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.211);
+}
+#HP_child_Content > div > h1 {
+  margin: 0;
+}
+#HP_child_Content > div > p {
+  margin: 0;
+}
+#HP_child_Dk {
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+#HP_child_Dk > div {
+  border: 1px solid white;
+  border-radius: 10px;
+  box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.273);
+}
+
+#HP_child_Dk > div > div:first-child {
+  display: flex;
+  padding-left: 10px;
+  gap: 10px;
+  background-color: #eff6ff;
+  height: 60px;
+  align-items: center;
+  border-radius: 10px 10px 0px 0px;
+}
+#HP_child_Dk > div > div:first-child > p {
+  color: black;
+  margin: 0;
+  height: 60%;
+  align-content: center;
+}
+#HP_child_Dk > div > div:first-child > p:hover {
+  border-bottom: 1px solid #7263eb;
+  cursor: pointer;
+  color: #2150ca;
+}
+#HP_child_Dk > div > div:last-child {
+  border-radius: 0px 0px 10px 10px;
+}
+#HP_child_Dk > div > div:last-child > table {
+  width: 100%;
+  border-spacing: 0;
+}
+#HP_child_Dk > div > div:last-child > table > tbody > tr > td {
+  text-align: center;
+  height: 50px;
+}
+#HP_child_Dk > div > div:last-child > table > thead > tr > th {
+  height: 40px;
+  background-color: #eff6ff;
+  color: #7263eb;
+}
+#HP_child_Dk > div > div:last-child > table > tbody tr:hover {
+  cursor: pointer;
+  background-color: #183b9268;
+  color: white;
+}
+#HP_child_footer {
+  width: 100%;
+  height: 20%;
+  border: 1px solid white;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px 10px 0px 0px;
+
+  background-color: #f9fafb;
+  box-shadow: 0px 2px 5px black;
+}
+#HP_child_footer > div:first-child {
+  display: flex;
+
+  align-items: center;
+  width: 39%;
+  justify-content: center;
+  gap: 10px;
+}
+#HP_child_footer > div:first-child > * {
+  align-content: center;
+  font-size: 19px;
+}
+#HP_child_footer > div:last-child {
+  width: 50%;
+
+  align-content: center;
+  text-align: right;
+  padding-right: 50px;
+}
+#HP_child_footer > div:last-child > button:last-child {
+  width: 50%;
+  height: 50px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(29, 78, 216);
+  color: white;
+  border: 1px solid rgb(29, 78, 216);
+}
+#HP_child_footer > div:last-child > button {
+  font-size: 22px;
+}
+#HP_child_footer > div:last-child > button:first-child {
+  width: 16%;
+  height: 50px;
+  border-radius: 10px;
+  background-color: #4b5563;
+  color: white;
+}
